@@ -1,0 +1,24 @@
+[project]
+name = "fastapi-orm"
+version = "0.1.0"
+description = "FastAPI + SQLAlchemy + JWT"
+requires-python = ">=3.10"
+dependencies = [
+    "psycopg2-binary (>=2.9.13,<3.0.0)",
+    "fastapi (>=0.115,<0.116)",
+    "sqlalchemy (>=2.0,<3.0)",
+    "uvicorn (>=0.30,<0.31)",
+    "alembic (>=1.13,<2.0)",
+    "pydantic-settings (>=2.6,<3.0)",
+    "pyjwt (>=2.8,<3.0)",
+    "pwdlib[argon2] (>=0.2,<1.0)",
+    "python-multipart (>=0.0.9,<1.0)",
+    "python-dotenv (>=1.0,<2.0)",
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
